@@ -12,27 +12,29 @@ I build code that works. Plain and simple. No fluff.
 - Ship, test, iterate — deliver working products, not just prototypes  
 
 
-## 📂 What You’ll Find Here (Public Projects)
+## 📂 Public Projects (Highlights)
 
-While I’ve worked on 10+ company projects (private due to policy), here are the public ones that showcase my skills:
+While I’ve contributed to 10+ company projects (private due to policy), here are some public works:
 
-- **Flutter Apps & eCommerce Projects**  
-  - **S-NEWS-App** & **Admin-Panel-S-NEWS-APP** — News reading and management app with API integration  
-  - **Customer eCommerce App** — Mobile shopping and payment integration  
-  - **Kosuke Mobile App** — Full mobile app project with real-world features  
+### Flutter Apps & eCommerce
+| Project | Description | Link |
+|---------|-------------|------|
+| **S-NEWS-App** | News reader app with full API integration | [Repo](https://github.com/sanjai45-m/S-NEWS-App) |
+| **Admin-Panel-S-NEWS-APP** | Admin dashboard for managing S-NEWS content | [Repo](https://github.com/sanjai45-m/Admin-Panel-S-NEWS-APP) |
+| **Customer eCommerce App** | Mobile shopping app with payment integration | [Repo](https://github.com/sanjai45-m/Customer-eCommerce-App) |
+| **Kosuke Mobile App** | Full-featured mobile app for real-world workflow | [Repo](https://github.com/sanjai45-m/Kosuke-Mobile-App) |
 
-- **Backend & Server Projects**  
-  - **nodejs_server** — Node.js backend / REST API utilities  
-  - **test-api** — API testing and backend helper scripts  
+### Backend & Server
+- **nodejs_server** — Node.js REST API utilities  
+- **test-api** — Backend testing scripts  
 
-- **Python Projects & Crawlers**  
-  - Automation scripts and crawlers for data extraction  
-  - Resume-job matching and data processing projects  
+### Python Projects & Crawlers
+- Automation scripts and crawlers for data extraction  
+- Resume-job matching and data processing projects  
 
-> More public Flutter and backend apps will be added as I organize them.
+> More public Flutter & backend projects will be added soon.
 
 ---
-
 ## 🚀 What I’m Good At  
 
 - Fast iteration — building minimum-viable products with working backend + frontend/mobile + payment/API flow  
