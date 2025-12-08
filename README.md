@@ -11,15 +11,27 @@ I build code that works. Plain and simple. No fluff.
 - Work with payment integrations, API integrations, and full end-to-end flows  
 - Ship, test, iterate — deliver working products, not just prototypes  
 
-## 📂 What You’ll Find Here  
 
-My public repositories reflect real work, experiments, and utility tools — not vanity projects:  
+## 📂 What You’ll Find Here (Public Projects)
 
-- **`nodejs_server`** — a server-side project / backend code base  
-- **`test-api`** — API testing / backend testing utilities  
-- **`Parking-Bill`** & **`E-bill`** — apps / tools related to billing / payments  
-- **`S-NEWS-App`** + **`Admin-Panel-S-NEWS-APP`** — a full web + admin + possibly mobile/news application setup  
-- Other smaller/experimental repos that show my explorations and learning path  
+While I’ve worked on 10+ company projects (private due to policy), here are the public ones that showcase my skills:
+
+- **Flutter Apps & eCommerce Projects**  
+  - **S-NEWS-App** & **Admin-Panel-S-NEWS-APP** — News reading and management app with API integration  
+  - **Customer eCommerce App** — Mobile shopping and payment integration  
+  - **Kosuke Mobile App** — Full mobile app project with real-world features  
+
+- **Backend & Server Projects**  
+  - **nodejs_server** — Node.js backend / REST API utilities  
+  - **test-api** — API testing and backend helper scripts  
+
+- **Python Projects & Crawlers**  
+  - Automation scripts and crawlers for data extraction  
+  - Resume-job matching and data processing projects  
+
+> More public Flutter and backend apps will be added as I organize them.
+
+---
 
 ## 🚀 What I’m Good At  
 
