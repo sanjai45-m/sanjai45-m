@@ -1,5 +1,44 @@
-# 💫 About Me:
-👋 Hi, I'm Sanjai M!<br>I'm a skilled Software Developer with expertise in mobile development and web development. I enjoy creating intuitive, scalable applications using React.js, Flutter, Node.js, and Spring Boot.<br><br>💻 What I Do<br>🌐 Web development using React.js, JavaScript, and Node.js.<br>📱 Mobile app development with Flutter and Dart for cross-platform experiences.<br>🚀 Backend development with Node.js and Spring Boot.<br>🛠️ Familiar with Docker, Git, and GitHub for version control and collaboration.<br>🌟 My Projects<br>Ambika Soaps Website: A live e-commerce platform showcasing homemade products.<br>Marina App: A service discovery app for browsing categories like nearby shops and bike mechanics.<br>ChatGPT Clone: An interactive chatbot app built using Flutter.<br>JKV Robotics Research Lab Website: A company website and admin tools for robotics research.<br>GetTaxi App: A rider booking taxi app, developed as part of a team, enabling drivers to manage rides and users to book taxis.<br>📚 Learning and Growth<br>I'm passionate about diving into advanced concepts in React.js and Flutter. I continually seek to refine my skills in both frontend and backend technologies, taking on exciting challenges along the way.<br><br>📫 Let’s Connect<br>Feel free to check out my projects, contribute, or reach out to collaborate!
+# 👋 Hey, I’m MS — aka sanjai45-m  
+
+I build code that works. Plain and simple. No fluff.  
+
+## 🔧 What I Do  
+
+- Build mobile apps using **Flutter**  
+- Build Android apps in **Java**  
+- Build web apps using **React.js + JavaScript**  
+- Build and maintain backend / server-side code (Node.js / simple APIs) when needed  
+- Work with payment integrations, API integrations, and full end-to-end flows  
+- Ship, test, iterate — deliver working products, not just prototypes  
+
+## 📂 What You’ll Find Here  
+
+My public repositories reflect real work, experiments, and utility tools — not vanity projects:  
+
+- **`nodejs_server`** — a server-side project / backend code base  
+- **`test-api`** — API testing / backend testing utilities  
+- **`Parking-Bill`** & **`E-bill`** — apps / tools related to billing / payments  
+- **`S-NEWS-App`** + **`Admin-Panel-S-NEWS-APP`** — a full web + admin + possibly mobile/news application setup  
+- Other smaller/experimental repos that show my explorations and learning path  
+
+## 🚀 What I’m Good At  
+
+- Fast iteration — building minimum-viable products with working backend + frontend/mobile + payment/API flow  
+- Working across stack: from server logic to UI, payment gateways to data flows  
+- Practical coding — I value code that does something real over hype or fancy patterns  
+- Maintaining and evolving existing projects — refining, fixing, expanding  
+
+## 🧠 What I’m Looking For  
+
+- Real-world problems to solve (apps, automation, services) — not “just code for fun.”  
+- Use-case driven work that results in usable software, not toy apps.  
+- Collaborations or opportunities where I can contribute across frontend + backend + mobile  
+
+## 🤝 Let’s Build  
+
+Browse my repos, test them, and if you see something you like — reach out.  
+If you have a project or idea needing a lean, functional dev (mobile, web, backend) — I’m interested.  
+
 
 
 ## 🌐 Socials:
