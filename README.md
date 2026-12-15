@@ -50,7 +50,7 @@ I'm a Mobile Application Developer specializing in **Flutter, Native Android (Ja
 #### 🏨 [IntelliStay — Hotel Management System (HMS)](https://play.google.com/store/apps/details?id=com.intellistay)
 * **Stack:** Flutter • HMS Architecture • REST APIs • Agile
 * **Highlights:** Mobile-first hotel management system supporting 45+ operational modules including reservations, room allocation, housekeeping, laundry operations, billing, and real-time operational sync.
-* **Links:** [🤖 Google Play Store](https://play.google.com/store/apps/details?id=com.intellistay)
+* **Links:** [🤖 Google Play Store](https://play.google.com/store/apps/details?id=com.intellistay) • [📱 Apple App Store](https://apps.apple.com/in/app/intellistay/id6754986506)
 
 #### ☕ [ATTI Cafe — Food Ordering & Payments (60+ Branches)](https://play.google.com/store/apps/details?id=com.aastratech.attitest&hl=en_IN)
 * **Stack:** Flutter • Razorpay • KNET • FCM
